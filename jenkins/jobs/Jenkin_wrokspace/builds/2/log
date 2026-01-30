@@ -1,0 +1,26 @@
+Started by an SCM change
+Running as SYSTEM
+Building in workspace /home/coder/project/workspace/jenkins/workspace/Jenkin_wrokspace
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/KMAYUR11/Python_Jenkins.git
+ > git init /home/coder/project/workspace/jenkins/workspace/Jenkin_wrokspace # timeout=10
+Fetching upstream changes from https://github.com/KMAYUR11/Python_Jenkins.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.30.2'
+ > git fetch --tags --force --progress -- https://github.com/KMAYUR11/Python_Jenkins.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/KMAYUR11/Python_Jenkins.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 9562b4ea01e5974fc0fc0fe189f1b7fd542df3ae (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 9562b4ea01e5974fc0fc0fe189f1b7fd542df3ae # timeout=10
+Commit message: "Auto-save-commit-1/30/2026--5:37:20-PM"
+First time build. Skipping changelog.
+[Jenkin_wrokspace] $ /bin/sh -xe /tmp/jenkins9597399265864994673.sh
++ cd python_project
++ python3 python_1.py
+Mayur Kadam
+Finished: SUCCESS

@@ -1,0 +1,8 @@
+Started by an SCM change
+Running as SYSTEM
+Building in workspace /home/coder/project/workspace/jenkins/workspace/Jenkin_wrokspace
+[Jenkin_wrokspace] $ /bin/sh -xe /tmp/jenkins869324879482803681.sh
++ cd python_project
+/tmp/jenkins869324879482803681.sh: line 2: cd: python_project: No such file or directory
+Build step 'Execute shell' marked build as failure
+Finished: FAILURE
